@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-gold-50: #FCFAF6;
+  --color-gold-100: #F4EFEB;
+  --color-gold-200: #E6DCD2;
+  --color-gold-300: #D8C7B4;
+  --color-gold-400: #B89A7A;
+  --color-gold-500: #9A7B56; /* Rich Amber Bronze */
+  --color-gold-600: #866743;
+  --color-gold-700: #6B4E2E;
+  --color-gold-900: #3E2B16;
+
+  --color-espresso-50: #FAF8F5;
+  --color-espresso-100: #F5EFEB;
+  --color-espresso-800: #2C2621; /* Warm dark espresso */
+  --color-espresso-900: #1B1714; /* Deep velvet black charcoal */
+}
+
+/* Base style setups */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-espresso-50);
+  color: var(--color-espresso-800);
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-serif);
+}
+
+/* Custom gorgeous scrollbar for luxury feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-espresso-50);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-200);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-400);
+}

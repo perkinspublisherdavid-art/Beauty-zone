@@ -1,0 +1,6 @@
+{
+  "name": "Beauty Zone",
+  "description": "Premium luxury wellness and medical aesthetic centre offering customised treatments in the United Kingdom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
